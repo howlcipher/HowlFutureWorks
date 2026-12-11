@@ -6,6 +6,13 @@ The repository is **desired organizational state**. Live Grok Bots are a deploye
 
 **Documentation:** https://howlcipher.github.io/HowlFutureWorks/
 
+## Project planning
+
+The root `.howlproject` marker identifies the canonical engineering plan
+for this repository. Organizational governance, workforce state, and
+operational records stay with HowlFutureWorks.
+
+
 ## Start here
 
 1. Read `organization.yaml` for canonical organization identity and repository naming.
