@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add canonical HowlProject placement and a CI guard.
+
 - **Dependency pins.** Tests now require pinned forms, a full commit SHA for actions and `==` for dev dependencies, not one exact version, so routine Dependabot bumps no longer fail them. Bump `actions/setup-python` to v7.1.0 and `pytest` to 9.2.0.
 
 - **Versioned handoff.** `schemas/handoff.schema.json` is `howlfutureworks.handoff/v1`: the organizational handoff between positions. An optional `schema_version` (the example sets it) must match when present; unversioned handoffs still validate. A machine handoff between AI workers on one task is HowlForge's `howlforge.checkpoint/v1`, which HowlRelay reads (see `docs/INTEROP.md` in howlcipher/howl).
