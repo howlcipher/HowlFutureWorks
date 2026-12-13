@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Add canonical HowlProject placement and a CI guard.
+- Add `docs/project_ownership_handoff_review.md`, a review of organization and decision record ownership and of project-level planning after the HowlProject handoff. Findings only; no behavior change.
 
 - **Dependency pins.** Tests now require pinned forms, a full commit SHA for actions and `==` for dev dependencies, not one exact version, so routine Dependabot bumps no longer fail them. Bump `actions/setup-python` to v7.1.0 and `pytest` to 9.2.0.
 
