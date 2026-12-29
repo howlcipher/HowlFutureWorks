@@ -1,6 +1,6 @@
 # ADR 0007: Reconcile Founding Charter with Portable Agent Capabilities and Local CLI Reality
 
-- Status: Proposed — Awaiting Owner Approval
+- Status: Ready for Final Owner Review (Strategy E+ Architectural Direction Approved 2026-12-29; Charter Amendments Pending Approval)
 - Date: 2026-12-29
 - Charter impact: Proposes explicit amendments only. Does **not** modify `CHARTER.md`, policies, routing files, or runtime code.
 
@@ -9,6 +9,8 @@
 `CHARTER.md` establishes durable organizational and security invariants for the Howl ecosystem. Subsequent evolution — including local CLI executor workflows, standalone CLI+JSON contracts, and the planning ownership handoff reviewed in `docs/project_ownership_handoff_review.md` — produced ten concrete gaps between `CHARTER.md` text and current operating reality.
 
 This ADR proposes a minimal reconciliation under the working direction **Strategy E+ (Foundation-First Hybrid Ecosystem)**: portable, independently useful agent capabilities for the core engineering, planning, verification, and governance stack, paired with independent domain applications and a narrow initial engineering focus.
+
+On 2026-12-29, the Owner approved Strategy E+ as the long-term architectural direction alongside Strategy D's narrow initial engineering focus, independently useful engineering capabilities, optional `HowlPlane` orchestration for standalone workflows, mandatory applicable governance for consequential operations, `HowlProject` as canonical planning authority, `HowlProof` as independent advisory verification, independent domain applications, CLI and versioned JSON as primary machine interfaces, preserved `Howl` installer scope, and the stronger Founding Charter invariants. Actual Charter modifications remain deferred until this ADR is explicitly approved and executed through a separate amendment PR.
 
 This record does not grant implementation, publication, or Charter-amendment authority. Each amendment takes effect only after explicit Owner approval.
 
